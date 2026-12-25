@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Decky SteamOS Plugins</title>
+<script>
+  // Auto-detect the browser language: Chinese -> zh-CN docs, otherwise English.
+  (function () {
+    var lang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+    var target = lang.indexOf("zh") === 0 ? "../README.zh-CN.md" : "../README.md";
+    location.replace(target);
+  })();
+</script>
+</head>
+<body>
+  <p>Redirecting… / 正在跳转…</p>
+  <p><a href="../README.md">English</a> · <a href="../README.zh-CN.md">中文</a></p>
+</body>
+</html>

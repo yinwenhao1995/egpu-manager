@@ -1,0 +1,10 @@
+{
+  "name": "显卡屋管家",
+  "author": "dsh-go",
+  "flags": ["root"],
+  "api_version": 1,
+  "publish": {
+    "tags": ["egpu", "hardware", "utility"],
+    "description": "在游戏模式里让 gamescope 重新接管 USB4 显卡屋，并支持安全弹出（AMD eGPU）"
+  }
+}
